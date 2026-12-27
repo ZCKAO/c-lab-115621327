@@ -88,7 +88,20 @@
 - **我修改了什麼?** 沒有修改
 - **我用自己的話解釋這段程式**:
   sqrt 會算出分數的平方根,回傳的是 double。乘以 10 之後,再用 (int) 轉成整數,小數會直接捨去,例如 50 分算出 70.7,結果是 70。
-  程式放在 src/bonus.c,編譯指令:gcc -std=c99 -Wall src/bonus.c -o /tmp/bonus -lm
+  程式放在 src/bonus.c,編譯指令:gcc -std=c99 -Wall -Isrc src/bonus.c src/grade.c -o /tmp/bonus -lm
+
+---
+
+## 紀錄 7(加分題)
+- **關卡**:B5 bubble_sort_count
+- **我的 Prompt**:
+  ```
+  接下來B5呢
+  ```
+- **AI 給的程式有沒有直接能用?** 能,三組陣列的交換次數是 5、15、0
+- **我修改了什麼?** 沒有修改
+- **我用自己的話解釋這段程式**:
+  排序方法和 L5 一樣,只是每次呼叫 swap 後就把次數加 1。swaps 是 main 裡 count 的地址,所以 (*swaps)++ 會直接改到 count,這和 L3 的 min_max 用指標帶回結果是同樣的做法。
 
 ---
 
